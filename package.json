@@ -1,0 +1,10 @@
+{
+  "name": "day13-task1-ecommerce-semantic-layout",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Day 13 Task 1: Semantic Layouts & Styling for E-commerce Product Catalogue (5,000 records)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "storeName": "NovaCart Storefront",
+  "port": 3013,
+  "totalRecords": 5000,
+  "pageSize": 24,
+  "maxQueryLength": 100
+}

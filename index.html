@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaCart — E-commerce Product Catalogue (5,000 SKUs)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="#top" class="brand">NovaCart</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#catalogue">Catalogue (5,000)</a></li>
+        </ul>
+      </nav>
+      <span id="perf-pill" class="perf-pill" aria-live="polite">5,000 SKUs Ready</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Semantic E-Commerce Architecture</p>
+          <h1>Curated Tech &amp; Lifestyle Catalogue at Scale</h1>
+          <p class="lead">
+            Responsive Flexbox and CSS Grid storefront rendering 5,000 product records
+            with windowed pagination for instant paint performance.
+          </p>
+        </div>
+        <aside class="hero-stats" aria-label="Catalogue Metrics">
+          <div class="stat-card"><strong>5,000</strong><span>Active SKUs</span></div>
+          <div class="stat-card"><strong>24</strong><span>Per Page Window</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalogue" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Product Catalogue</h2>
+          <p id="page-status">Loading 5,000 records...</p>
+        </header>
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 NovaCart Storefront</p>
+      <p>Windowed 5,000-Record Semantic Layout</p>
+    </div>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
